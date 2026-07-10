@@ -1,0 +1,24 @@
+P	http://alpha.example/a1
+T	2009-04-01 10:00:00
+Q	first phrase
+L	http://beta.example/b1
+L	http://gamma.example/c1
+
+P	http://beta.example/b1
+T	2009-04-01 11:00:00
+Q	second phrase
+L	http://gamma.example/c1
+L	http://delta.example/d1
+
+P	http://gamma.example/c1
+T	2009-04-01 12:00:00
+L	http://alpha.example/a1
+L	http://delta.example/d1
+
+P	http://delta.example/d1
+T	2009-04-01 13:00:00
+L	http://epsilon.example/e1
+
+P	http://epsilon.example/e1
+T	2009-04-01 14:00:00
+L	http://delta.example/d1

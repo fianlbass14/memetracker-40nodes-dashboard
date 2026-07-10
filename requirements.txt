@@ -1,0 +1,6 @@
+neo4j>=5.20,<7
+pandas>=2.0
+matplotlib>=3.8
+networkx>=3.2
+streamlit>=1.58,<2
+plotly>=6.0,<7

@@ -1,0 +1,33 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables and passwords
+.env
+.streamlit/secrets.toml
+
+# Large raw dataset
+quotes_2009-04.txt.gz
+*.gz
+
+# Generated Neo4j import data
+data/neo4j_import/
+
+# Neo4j local volumes
+neo4j_data/
+neo4j_logs/
+neo4j_plugins/
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

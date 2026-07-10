@@ -1,0 +1,28 @@
+{
+  "preparation": {
+    "generated_at_utc": "2026-07-10T16:03:08.026599+00:00",
+    "source": "https://snap.stanford.edu/data/bigdata/memetracker9/quotes_2009-04.txt.gz",
+    "parameters": {
+      "max_documents": 50000,
+      "top_sites": 40,
+      "min_edge_weight": 1,
+      "include_self_links": false
+    },
+    "statistics": {
+      "documents_seen": 50000,
+      "raw_links_seen": 70966,
+      "selected_sites": 40,
+      "directed_edges": 36,
+      "undirected_edges": 36
+    }
+  },
+  "nodes": 40,
+  "undirected_edges": 36,
+  "eigenvector_iterations": 50,
+  "eigenvector_delta": 0.006993723212749159,
+  "pagerank_iterations": 24,
+  "pagerank_delta": 5.32042992995585e-10,
+  "louvain_sweeps": 30,
+  "last_moved": 36,
+  "modularity": -0.0729581135890217
+}
